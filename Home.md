@@ -1,0 +1,1 @@
+[Here] is a guide on how to configure eclipse to build binaries for TI Tiva-C.
