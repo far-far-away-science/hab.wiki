@@ -1,1 +1,2 @@
-[HERE](tiva_c_compile) is a guide on how to configure eclipse to build binaries for TI Tiva-C.
+Guides:
+* [Tiva-C with Eclipse/GCC/LMFlash](tiva_c_compile)
