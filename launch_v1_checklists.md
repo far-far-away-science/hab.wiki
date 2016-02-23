@@ -1,5 +1,7 @@
 **Launch day is set to Saturday so people can plan ahead**
 
+**We need at least 3 people for launch and recovery (preferably 4 or more)**
+
 * **Initial GO decision will be issued on Thursday lunch (12:00 PST)**
 * **Updated GO decision will be issued on Friday morning (08:00 PST)**
 * **Final GO decision will be issued on Friday evening (16:00 PST)**
