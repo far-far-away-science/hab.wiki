@@ -8,14 +8,14 @@
 * **Updated GO decision will be issued on Friday morning (08:00 PST)**
 * **Final GO decision will be issued on Friday evening (16:00 PST)**
 
-# 1-3 Days Before Launch
+# Thursday (-2 Day) Before Launch
 * Make sure we have a fresh set of batteries
 * Purchase helium
-* Do a dry run of the launch check list
 * Print guides on how to fill balloon
 * Print guides on hot to tie balloon to payload
+* Do a dry run of the launch check list (Garage B27 at 19:00 start time)
 
-# Day Before Launch
+# Friday (-1 Day) Before Launch
 * Charge phones
 * Charge radios
 * Charge laptops
@@ -30,7 +30,8 @@
 * Pack radios
 * Pack antennas
 
-# Launch Day
+# Saturday Launch Day
+
 ## [Team 1 - Balloon]
 * Unwrap / check balloon
 * Assemble filling hose
