@@ -28,7 +28,6 @@
 * Assemble filling hose
 * Move cylinders from the car to open area so balloon has 0 chance of hitting anything while being inflated
 * Connect hose to balloon / cylinder
-* Begin filling
 
 ## [Team 2 - Electronics]
 * Replace batteries
@@ -42,5 +41,6 @@
 
 ## [Everybody after Team 1 and Team 2 are done]
 * GO / NO GO decision
+* Begin filling
 * Attach case to balloon
 * Release
