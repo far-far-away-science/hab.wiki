@@ -41,6 +41,6 @@
 * Assemble the case
 
 ## [Everybody after Team 1 and Team 2 are done]
-* Go / No go decision
+* GO / NO GO decision
 * Attach case to balloon
 * Release
