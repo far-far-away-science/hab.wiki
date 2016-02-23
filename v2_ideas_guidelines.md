@@ -10,6 +10,9 @@
 * Need to discuss if we want static drogue device or usual parachute
 * 2x independent case detachment system (to release balloon)
 * One case for large payloads (>1.6kg) and one for small (<1.6kg) or one for all?
+* Modular for easy replacements/repairs?
+* Reusable?
+* Easy payload install
 
 # Radio
 * Do we need APRS?
