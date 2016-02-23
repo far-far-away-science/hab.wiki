@@ -1,3 +1,7 @@
+# General design
+* Light payload (<1.6kg with case)?
+* Heavy payload (>1.6kg with case)?
+
 # Case
 * One large compartment for payload (min 10x10x10cm desired ~15x15x15cm)
 * Ability to mount gyro-stabilized cameras
@@ -15,3 +19,4 @@
 # Electronics
 * Low power
 * Redundancy
+* Live video feed
