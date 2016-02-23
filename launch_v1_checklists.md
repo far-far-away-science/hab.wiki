@@ -2,12 +2,15 @@
 * Make sure we have a fresh set of batteries
 * Purchase helium
 * Do a dry run of the launch check list
+* Print guides on how to fill balloon
+* Print guides on hot to tie balloon to payload
 
 # Day Before Launch
 * Pack cover / plastic sheet which can be used for balloon inflation
 * Charge phones
 * Charge radios
 * Charge laptops
+* Charge GoPro
 * Fuel cars
 * Pack food
 
@@ -20,5 +23,16 @@
 * Begin filling
 
 ## [Team 2 - Electronics]
+* Replace batteries
+* Make sure Tiva-C boots
+* Make sure Raspberry PI boots
+* Make sure I2C comms between 2 boards is working fine
+* Connect to Raspberry PI using LAN and make sure it is writing data to SD
+* Test radio signal (receive APRS messages)
+* Turn on GoPro recording
+* Assemble the case
 
 ## [Everybody after Team 1 and Team 2 are done]
+* Go / No go decision
+* Attach case to balloon
+* Release
