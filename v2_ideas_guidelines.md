@@ -5,7 +5,7 @@
 # Case
 * One large compartment for payload (min 10x10x10cm desired ~15x15x15cm)
 * Ability to mount gyro-stabilized cameras
-* Ability to have a up pointing camera
+* Ability to have a upwards pointing camera
 * Light
 * Need to discuss if we want static drogue device or usual parachute
 * 2x independent case detachment system (to release balloon)
