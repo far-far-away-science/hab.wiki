@@ -37,6 +37,7 @@
 * Assemble filling hose
 * Move cylinders from the car to open area so balloon has 0 chance of hitting anything while being inflated
 * Connect hose to balloon / cylinder
+* Check everything is in working condition
 
 ## [Team 2 - Electronics]
 * Replace batteries
