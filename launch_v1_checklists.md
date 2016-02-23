@@ -1,3 +1,8 @@
+**Launch day is set to Saturday so people can plan ahead**
+**Initial GO decision will be issued on Thursday lunch (12:00 PST)**
+**Updated GO decision will be issued on Friday morning (8:00 PST)**
+**Final GO decision will be issued on Friday evening (16:00 PST)**
+
 # 1-3 Days Before Launch
 * Make sure we have a fresh set of batteries
 * Purchase helium
