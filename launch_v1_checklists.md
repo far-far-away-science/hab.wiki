@@ -1,5 +1,7 @@
 **Launch day is set to Saturday so people can plan ahead**
 
+**Launch time is ~30 minutes after sunrise (on March 5th sunrise is at 06:41 PST)**
+
 **We need at least 3 people for launch and recovery (preferably 4 or more)**
 
 * **Initial GO decision will be issued on Thursday lunch (12:00 PST)**
@@ -14,13 +16,19 @@
 * Print guides on hot to tie balloon to payload
 
 # Day Before Launch
-* Pack cover / plastic sheet which can be used for balloon inflation
 * Charge phones
 * Charge radios
 * Charge laptops
 * Charge GoPro
 * Fuel cars
 * Pack food
+* Pack scales / force gauge to measure balloon lift while filling
+* Pack balloon
+* Pack helium
+* Pack cover / plastic sheet which can be used for balloon inflation
+* Pack case
+* Pack radios
+* Pack antennas
 
 # Launch Day
 ## [Team 1 - Balloon]
