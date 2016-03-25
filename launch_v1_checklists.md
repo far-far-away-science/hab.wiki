@@ -36,6 +36,7 @@
 * [Pavel] Pack rope to tie balloon to payload case
 * [Pavel] Pack spare board
 * [Pavel] Pack multimeter
+* [Pavel] Pack tarp for balloon unfolding
 
 # Saturday Launch Day
 
