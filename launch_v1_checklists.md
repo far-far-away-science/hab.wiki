@@ -33,6 +33,8 @@
 * Pack saw / guide in case we need to cut adaptors for balloon filling
 * Pack balloon filling adaptor / hoses
 * Pack rope to tie balloon to payload case
+* Pack spare board
+* Pack multimeter
 
 # Saturday Launch Day
 
