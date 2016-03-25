@@ -24,14 +24,15 @@
 * Pack food
 * Pack scales / force gauge to measure balloon lift while filling
 * Pack balloon
-* Pack helium
+* [Adi] Pack helium
 * Pack cover / plastic sheet which can be used for balloon inflation
 * Pack case
 * Pack radios
+* [Adi] Pack backup antenna
 * Pack antennas
 * Pack electric tape
 * Pack saw / guide in case we need to cut adaptors for balloon filling
-* Pack balloon filling adaptor / hoses
+* [Adi] Pack balloon filling adaptor / hoses
 * Pack rope to tie balloon to payload case
 * Pack spare board
 * Pack multimeter
