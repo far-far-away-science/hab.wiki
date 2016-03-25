@@ -38,6 +38,7 @@
 * [Pavel] Pack multimeter
 * [Pavel] Pack tarp for balloon unfolding
 * [Adi] Pack proper keys for connecting/disconnecting hoses/regulator 
+* [Adi] Test that the regulator works and produces correct pressure on each of the tanks
 
 # Saturday Launch Day
 
