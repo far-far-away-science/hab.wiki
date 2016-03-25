@@ -22,20 +22,20 @@
 * Charge GoPro
 * Fuel cars
 * Pack food
-* Pack scales / force gauge to measure balloon lift while filling
-* Pack balloon
+* [Pavel, Adi] Pack scales / force gauge to measure balloon lift while filling
+* [Pavel] Pack balloon 2x
 * [Adi] Pack helium
-* Pack cover / plastic sheet which can be used for balloon inflation
-* Pack case
-* Pack radios
+* [Pavel] Pack cover / plastic sheet which can be used for balloon inflation
+* [Pavel] Pack case
+* [Pavel] Pack radios
 * [Adi] Pack backup antenna
-* Pack antennas
-* Pack electric tape
-* Pack saw / guide in case we need to cut adaptors for balloon filling
+* [Pavel] Pack antennas
+* [Pavel] Pack electric tape
+* [Pavel] Pack saw / guide in case we need to cut adaptors for balloon filling
 * [Adi] Pack balloon filling adaptor / hoses
-* Pack rope to tie balloon to payload case
-* Pack spare board
-* Pack multimeter
+* [Pavel] Pack rope to tie balloon to payload case
+* [Pavel] Pack spare board
+* [Pavel] Pack multimeter
 
 # Saturday Launch Day
 
