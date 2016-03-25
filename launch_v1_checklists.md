@@ -37,6 +37,7 @@
 * [Pavel] Pack spare board
 * [Pavel] Pack multimeter
 * [Pavel] Pack tarp for balloon unfolding
+* [Adi] Pack proper keys for connecting/disconnecting hoses/regulator 
 
 # Saturday Launch Day
 
