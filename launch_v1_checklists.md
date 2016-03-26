@@ -32,7 +32,7 @@
 * [Pavel] Pack antennas
 * [Pavel] Pack electric tape
 * [Pavel] Pack saw / guide in case we need to cut adaptors for balloon filling
-* [Adi] Pack balloon filling adaptor / hoses
+* <s>[Adi] Pack balloon filling adaptor / hoses</s>
 * [Pavel] Pack rope to tie balloon to payload case
 * [Pavel] Pack spare board
 * [Pavel] Pack multimeter
