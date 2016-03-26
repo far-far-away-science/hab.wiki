@@ -38,7 +38,7 @@
 * [Pavel] Pack multimeter
 * [Adi] Pack proper keys for connecting/disconnecting hoses/regulator 
 * [Adi] Before leaving, test that the regulator works and produces correct pressure on each of the tanks
-* [Adi] Bring tough elastic bands for tying down the balloon
+<s>* [Adi] Bring tough elastic bands for tying down the balloon</s>
 
 
 # Saturday Launch Day
