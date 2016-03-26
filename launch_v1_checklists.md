@@ -24,11 +24,11 @@
 * Pack food
 * [Pavel, Adi] Pack scales / force gauge to measure balloon lift while filling
 * [Pavel] Pack balloon 2x
-* [Adi] Pack helium
+* <s>[Adi] Pack helium</s>
 * [Pavel] Pack cover / plastic sheet which can be used for balloon inflation
 * [Pavel] Pack case
 * [Pavel] Pack radios
-* [Adi] Pack backup antenna
+* <s>[Adi] Pack backup antenna</s>
 * [Pavel] Pack antennas
 * [Pavel] Pack electric tape
 * [Pavel] Pack saw / guide in case we need to cut adaptors for balloon filling
@@ -36,9 +36,9 @@
 * [Pavel] Pack rope to tie balloon to payload case
 * [Pavel] Pack spare board
 * [Pavel] Pack multimeter
-* [Adi] Pack proper keys for connecting/disconnecting hoses/regulator 
+* <s>[Adi] Pack proper keys for connecting/disconnecting hoses/regulator </s>
 * [Adi] Before leaving, test that the regulator works and produces correct pressure on each of the tanks
-<s>* [Adi] Bring tough elastic bands for tying down the balloon</s>
+* <s>[Adi] Bring tough elastic bands for tying down the balloon</s>
 
 
 # Saturday Launch Day
