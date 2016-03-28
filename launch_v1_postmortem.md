@@ -30,8 +30,9 @@ Lessons learned:
 - Weight of the Helium adapter unknown
 
 Lessons learned:
-- we need to have a clear idea about the weight of the adapters and the water bottle counterbalance (water bottle sizing). This can be done well before launch.
-- just as a backup, bring an additional water bottle and accurate digital scale for weight measurement.
+- we need to have a clear idea about the exact weight of the adapters and the water bottle counterbalance (water bottle sizing). 
+- prepare pre-measured water bottle. This can be done well before launch.
+- just as a backup, bring an additional water bottle and accurate digital scale for weight measurement
 
 
 Recommendations for next launch:
