@@ -21,3 +21,5 @@ Please add you thoughts here:
 * Develop or choose best APRS or other radio software to all cars (share best practices, etc)
 * Do more formal stages completion reviews (to make sure things can be fixed sooner and before the launch)
 * Need to code all boards so in case of the failure things will restart or reboot/restart
+* If possible use longer cables for GPS antennas so we can mount GPS inside or even solder them on the same board as MCU.
+* Having 2 GPS is a good thing as we have 2 antennas and higher chance of a fix on the ground (as package can get damaged).
