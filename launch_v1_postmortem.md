@@ -18,3 +18,5 @@ Please add you thoughts here:
 * Write the contact info on it
 * Weight/volume measurement for helium
 * Bring more water bottles to hold tarp
+* Develop or choose best APRS or other radio software to all cars (share best practices, etc)
+* Do more formal stages completion reviews (to make sure things can be fixed sooner and before the launch)
