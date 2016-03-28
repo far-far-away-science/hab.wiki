@@ -25,7 +25,7 @@ Lessons learned:
 - Design for recoverability/redundancy on all parts. Everything needs to be actively restartable (by a watchdog, etc) if it enters in a bad state. 
 - Add more redundant telemetry to figure out what's going on (separate log storage in Flash?) 
 
-3) P1 - unclear Helium measurement procedure. Root causes:
+3) P1 - unclear Helium measurement procedure (that said, it turned out that the amount of Helium was exactly right, but we were lucky). Root causes:
 - We did not have accurate weight measurement device
 - Weight of the Helium adapter unknown
 
