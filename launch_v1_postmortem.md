@@ -17,3 +17,4 @@ Please add you thoughts here:
 * Fly a plane?
 * Write the contact info on it
 * Weight/volume measurement for helium
+* Bring more water bottles to hold tarp
