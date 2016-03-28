@@ -20,3 +20,4 @@ Please add you thoughts here:
 * Bring more water bottles to hold tarp
 * Develop or choose best APRS or other radio software to all cars (share best practices, etc)
 * Do more formal stages completion reviews (to make sure things can be fixed sooner and before the launch)
+* Need to code all boards so in case of the failure things will restart or reboot/restart
