@@ -30,7 +30,7 @@ Lessons learned:
 - Weight of the Helium adapter unknown
 
 Lessons learned:
-- we need to have a clear idea about the exact weight of the adapters and the water bottle counterbalance (water bottle sizing). 
+- we need to have a clear idea about the exact weight of the balloon, adapters and the water bottle counterbalance (water bottle sizing). Precision should be grams.  
 - prepare pre-measured water bottle. This can be done well before launch.
 - just as a backup, bring an additional water bottle and accurate digital scale for weight measurement
 
