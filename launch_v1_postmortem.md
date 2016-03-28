@@ -9,7 +9,8 @@ Failure analysis:
 
 Lessons learned: 
 
-- Never fly something untested. Always have tested spares available for everything (spare SD cards)
+- Never fly something untested. 
+- Always have tested spares available for everything (spare SD cards)
 - Design for recoverability/redundancy on all critical parts. Use two GoPros or more. Different models even better. 
 - add telemetry for GoPro running (LED "light on" detection, etc) and transmit/log it it as part of regular telemetry
 - Block possibility that "off" button is pressed (cap on top of it?)
