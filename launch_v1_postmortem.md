@@ -6,3 +6,5 @@ Please add you thoughts here:
 * Everybody should wear hiking boots
 * We need to have maybe 2 cameras, turn on cameras before releasing the balloon
 * Might be a good idea to have a quadcopter which can detect radio signal so we can find payload better
+* Pack food so we can it in the car or immediately after recovering payload
+* Send one car in advance in a direction of predicted balloon movement
