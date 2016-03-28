@@ -16,10 +16,10 @@ Lessons learned:
 - Block possibility that "off" button is pressed (cap on top of it?)
 
 2) P0: Raspberry Pi failed to log after 8 km. Final altitude not captured. Potential issues (analysis ongoing): 
+- missing watchdog-initiated reboot procedure? (not implemented) 
 - I2C driver bug (unknown if it was fixed)
 - old/improper Windows version on the SD card? (unknown)
 - temperature stress? (no thermal sensor on the Raspberry Pi CPU). Equipment not tested in vacuum prior to flight. Easy to test post-mortem (we have a vacuum chamber)
-- missing reboot procedure? (not implemented) 
 
 Lessons learned:
 - Never fly something untested. Don't avoid testing for near-vacuum conditions
