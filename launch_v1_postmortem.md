@@ -24,7 +24,15 @@ Lessons learned:
 - Never fly something untested. Try testing for near-vacuum conditions on ground prior to flight
 - Design for recoverability/redundancy on all parts. Everything needs to be actively restartable (by a watchdog, etc) if it enters in a bad state. 
 - Add more redundant telemetry to figure out what's going on (separate log storage in Flash?) 
-       
+
+3) P1 - unclear Helium measurement procedure. Root causes:
+- We did not have accurate weight measurement device
+- Weight of the Helium adapter unknown
+
+Lessons learned:
+- we need to have a clear idea about the weight of the adapters and the water bottle counterbalance (water bottle sizing). This can be done well before launch.
+- just as a backup, bring an additional water bottle and accurate digital scale for weight measurement.
+
 
 Recommendations for next launch:
 * Payload should be easy to attach to the balloon and boards should be easy to install there as well.
