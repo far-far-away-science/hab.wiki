@@ -6,6 +6,14 @@ Please add you thoughts here:
 * Everybody should wear hiking boots
 * We need to have maybe 2 cameras, turn on cameras before releasing the balloon
 * Might be a good idea to have a quadcopter which can detect radio signal so we can find payload better
-* Pack food so we can it in the car or immediately after recovering payload
+* Pack food/lunch/dinner so we can it in the car or immediately after recovering payload
 * Send one car in advance in a direction of predicted balloon movement
 * Bring spares of everything, including SD cards
+* Have APRS setup in car ahead of time
+    * Decide on carpools ahead of time so the above can happen
+* Electron backup? Lora? SSTV/ATV xmit?
+* SSID per gps or pick the best GPS in software...
+* Fix message/alt format
+* Fly a plane?
+* Write the contact info on it
+* Weight/volume measurement for helium
