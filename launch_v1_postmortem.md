@@ -1,12 +1,15 @@
 Please add you thoughts here:
 
 Failure analysis:
+
 1) P0: GoPro did not record video. Potential root causes (analysis ongoing): 
+
      - Improper foam case. SD card "stop" button was pressed by the foam case
      - Untested 64 GB SD card swapped last-minute (no other spares available?). Not sure if GoPro supports 64 GB cards
      - SD card corruption later on caused the loss of data. (investigation TBD).
 
 Lessons learned: 
+
 - Never fly something untested. Always have tested spares available for everything (spare SD cards)
 - Design for recoverability/redundancy on all critical parts. Use two GoPros or more. Different models even better. 
 - add telemetry for GoPro running (LED "light on" detection, etc) and transmit/log it it as part of regular telemetry
