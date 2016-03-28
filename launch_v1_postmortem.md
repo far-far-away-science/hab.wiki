@@ -21,7 +21,7 @@ Lessons learned:
 - temperature stress? (no thermal sensor on the Raspberry Pi CPU). Equipment not yet tested in vacuum prior to flight. Easy to test post-mortem though (we have a vacuum chamber)
 
 Lessons learned:
-- Never fly something untested. Don't avoid testing for near-vacuum conditions
+- Never fly something untested. Try testing for near-vacuum conditions on ground prior to flight
 - Design for recoverability/redundancy on all parts. Everything needs to be actively restartable (by a watchdog, etc) if it enters in a bad state. 
 - Add more redundant telemetry to figure out what's going on (separate log storage in Flash?) 
        
