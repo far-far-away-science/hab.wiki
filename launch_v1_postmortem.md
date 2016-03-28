@@ -31,7 +31,7 @@ Lessons learned:
 
 Lessons learned:
 - we need to have a clear idea about the exact weight of the balloon, adapters and the water bottle counterbalance (water bottle sizing). Precision should be grams.  
-- prepare pre-measured water bottle. This can be done well before launch.
+- prepare pre-measured water bottle using weight number above. This can be done well before launch.
 - just as a backup, bring an additional water bottle and accurate digital scale for weight measurement
 
 
