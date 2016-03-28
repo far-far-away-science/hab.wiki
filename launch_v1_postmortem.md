@@ -1,5 +1,31 @@
 Please add you thoughts here:
 
+Failure analysis:
+1) P0: GoPro did not record video. Potential root causes (analysis ongoing): 
+     - Improper foam case. SD card "stop" button was pressed by the foam case
+     - Untested 64 GB SD card swapped last-minute (no other spares available?). Not sure if GoPro supports 64 GB cards
+     - SD card corruption later on caused the loss of data. (investigation TBD).
+
+Lessons learned: 
+- Never fly something untested. Always have tested spares available for everything (spare SD cards)
+- Design for recoverability/redundancy on all critical parts. Use two GoPros or more. Different models even better. 
+- add telemetry for GoPro running (LED "light on" detection, etc) and transmit/log it it as part of regular telemetry
+- Block possibility that "off" button is pressed (cap on top of it?)
+
+2) P0: Raspberry Pi failed to log after 8 km. Final altitude not captured. Potential issues (analysis ongoing): 
+      - I2C driver bug (unknown if it was fixed)
+      - old/improper Windows version on the SD card? (unknown)
+      - temperature stress? (no thermal sensor on the Raspberry Pi CPU). Equipment not tested in vacuum prior to flight. Easy to test post-mortem (we have a vacuum chamber)
+      - missing reboot procedure? (not implemented) 
+
+Lessons learned:
+- Never fly something untested. Don't avoid testing for near-vacuum conditions
+- Design for recoverability/redundancy on all parts. Everything needs to be actively restartable (by a watchdog, etc) if it enters in a bad state. 
+- Add more redundant telemetry to figure out what's going on (separate log storage in Flash?) 
+       
+
+
+Recommendations for next launch:
 * Payload should be easy to attach to the balloon and boards should be easy to install there as well.
 * Raspberry PI was quite hot on the ground
 * All parts of the system should have status lights or displays which are visible from outside so we can make a go no go decision
