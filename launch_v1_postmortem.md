@@ -8,3 +8,4 @@ Please add you thoughts here:
 * Might be a good idea to have a quadcopter which can detect radio signal so we can find payload better
 * Pack food so we can it in the car or immediately after recovering payload
 * Send one car in advance in a direction of predicted balloon movement
+* Bring spares of everything, including SD cards
