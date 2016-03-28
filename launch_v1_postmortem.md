@@ -1,6 +1,6 @@
 Please add you thoughts here:
 
-Failure analysis:
+**Failure analysis**:
 
 1) P0: GoPro did not record video. Potential issues (analysis ongoing): 
 - Improper foam case. SD card "stop" button could have been pressed by the foam case
@@ -35,7 +35,7 @@ Lessons learned:
 - just as a backup, bring an additional water bottle and accurate digital scale for weight measurement
 
 
-Recommendations for next launch:
+**Recommendations for next launch**:
 * Payload should be easy to attach to the balloon and boards should be easy to install there as well.
 * Raspberry PI was quite hot on the ground
 * All parts of the system should have status lights or displays which are visible from outside so we can make a go no go decision
