@@ -39,6 +39,10 @@
 * <s>[Adi] Pack proper keys for connecting/disconnecting hoses/regulator </s>
 * [Adi] Before leaving, test that the regulator works and produces correct pressure on each of the tanks
 * <s>[Adi] Bring tough elastic bands for tying down the balloon</s>
+* Bring binoculars
+* Bring topological map
+* Bring flashlights
+* Need at least 2x handheld radios so we can chat to each other
 
 
 # Saturday Launch Day
