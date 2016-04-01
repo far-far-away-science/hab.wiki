@@ -45,6 +45,8 @@
 * Need at least 2x handheld radios so we can chat to each other
 * Bring 2x of each SD card we need
 * Test all SD cards (including spares)
+* Bring plenty water to weigh in tarp so it doesn't move
+* Bring water jug to judge how much helium we put into balloon
 
 # Saturday Launch Day
 
