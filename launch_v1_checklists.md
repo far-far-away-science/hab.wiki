@@ -43,7 +43,8 @@
 * Bring topological map
 * Bring flashlights
 * Need at least 2x handheld radios so we can chat to each other
-
+* Bring 2x of each SD card we need
+* Test all SD cards (including spares)
 
 # Saturday Launch Day
 
