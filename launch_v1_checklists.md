@@ -47,6 +47,7 @@
 * Test all SD cards (including spares)
 * Bring plenty water to weigh in tarp so it doesn't move
 * Bring water jug to judge how much helium we put into balloon
+* Treat all camera lenses and housing lens from inside with anti-fog solutions
 
 # Saturday Launch Day
 
