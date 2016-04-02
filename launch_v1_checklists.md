@@ -57,6 +57,7 @@
 * Move cylinders from the car to open area so balloon has 0 chance of hitting anything while being inflated
 * Connect hose to balloon / cylinder
 * Check everything is in working condition
+* Make sure we write contact information on the case
 
 ## [Team 2 - Electronics]
 * Replace batteries
