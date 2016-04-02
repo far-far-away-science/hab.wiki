@@ -1,3 +1,6 @@
+[Launch Video](https://www.youtube.com/watch?v=eaSvYrF2rMY)
+[Balloon & car animated tracks](https://youtu.be/8PShsDQDz8Q)
+
 V2
 * [Ideas / Design guidelines for V2](v2_ideas_guidelines)
 
