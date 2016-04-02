@@ -48,6 +48,7 @@
 * Bring plenty water to weigh in tarp so it doesn't move
 * Bring water jug to judge how much helium we put into balloon
 * Treat all camera lenses and housing lens from inside with anti-fog solutions
+* Permanent markers to write information on balloon case
 
 # Saturday Launch Day
 
@@ -57,7 +58,6 @@
 * Move cylinders from the car to open area so balloon has 0 chance of hitting anything while being inflated
 * Connect hose to balloon / cylinder
 * Check everything is in working condition
-* Make sure we write contact information on the case
 
 ## [Team 2 - Electronics]
 * Replace batteries
@@ -68,6 +68,7 @@
 * Test radio signal (receive APRS messages)
 * Turn on GoPro recording
 * Assemble the case
+* Make sure we write contact information on the case
 
 ## [Everybody after Team 1 and Team 2 are done]
 * GO / NO GO decision
