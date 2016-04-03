@@ -49,6 +49,7 @@
 * Bring water jug to judge how much helium we put into balloon
 * Treat all camera lenses and housing lens from inside with anti-fog solutions
 * Permanent markers to write information on balloon case
+* Check that helium cylinders can be used (cover removed, regulators work)
 
 # Saturday Launch Day
 
