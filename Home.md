@@ -1,5 +1,9 @@
 Thank you Lee Burton for capturing all the info and putting all this together.
-* [Launch Video](https://www.youtube.com/watch?v=eaSvYrF2rMY)
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=eaSvYrF2rMY
+" target="_blank"><img src="http://img.youtube.com/vi/v/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
+* [Launch Video](https://www.youtube.com/watch?v=)
 * [Balloon & car animated tracks](https://youtu.be/8PShsDQDz8Q)
 
 V2
