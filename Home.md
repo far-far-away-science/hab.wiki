@@ -1,5 +1,6 @@
 Thank you Lee Burton for capturing all the info and putting all this together.
-* [Launch Video](https://www.youtube.com/watch?v=eaSvYrF2rMY)
+* [Payload case test video](https://www.youtube.com/watch?v=WCActfjX634)
+* Launch Video](https://www.youtube.com/watch?v=eaSvYrF2rMY)
 * [Balloon & car animated tracks](https://youtu.be/8PShsDQDz8Q)
 
 V2
